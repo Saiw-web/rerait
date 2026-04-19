@@ -1,0 +1,6 @@
+pyrogram
+sentence-transformers
+apscheduler
+mistralai
+python-dotenv
+sqlite3
